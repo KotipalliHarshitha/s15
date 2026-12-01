@@ -1,0 +1,388 @@
+1.HTML is a web development programming used to create static websites
+Ex: YouTube , KLERP.
+2.The structure of HTML program 
+  a)html program is a collection of different tags.
+  b)Must maintain open and closed tags.
+  Ex: 
+   <html>....open tag
+   </html>...closed tag
+--------------------
+   <head>
+   </head>
+--------------------
+Structure of HTML program:
+<!Doctype>
+<html>
+<title>
+</title>
+<body>
+----------------
+--------------------
+----------------------
+</body>
+</html>
+------------------------
+Various tags used in web development or web Design:
+------------------------
+Heading Tags:
+<h1></h1>
+<h2></h2>
+<h3></h3>
+<h4></h4>
+<h5></h5>
+<h6></h6>
+
+<h1>Full stack web development</h1>
+<h3>Sub heading</h3>
+--------------------------
+my name is Harshi i am from cse1 dept
+
+<p>my name is Harshi i am from cse1 dept</p>
+<br>...break tag or self ended tag
+<hr>
+--------------------------
+Ex:
+ 1. Write an HTML program to display an employee table with the following details
+emdid
+empname
+empsalary
+empimage
+edit
+delete
+ Sol:
+
+<table>....</table>
+<tr>...</tr>....Table row
+<th>...</th>....Table Heading
+<td>...</td>...Table data
+-----------------------
+image tag :
+
+After creating the folder ,place an image into the folder.
+------------------------
+How to display an image on webpage?
+<img src ="name of the image along with extension" alt="not found", width =50px,height=50px>
+<img src ="images.webp" alt="not found", width =50px and height=50px>
+------------------------------------------------------------
+https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css
+---------------------------------------------------------
+What is CSS?
+
+CSS-Cascading Style Sheets
+
+used to beautify the HTML pages.
+
+How many ways we can Apply CSS to an HTML Document?
+1.inline CSS
+2.Internal CSS
+3.External CSS and for every type allow us to apply various ways to arrange element in the web page
+
+1.CSS to a tag
+2.CSS to a ID
+3.Css to a class
+================================
+List:
+
+What is the perpose of abbr tag in HTML
+
+
+<h5 style="background-color: orange;">Example for abbrivation tag:</h5>
+    <p><abbr title="Hypertext Markup Language">HTML</abbr></p>
+    <abbr title="Cascading Style Sheet">CSS</abbr> <br> <br>
+<abbr title="Java Script">JS</abbr>
+
+
+
+<h3>Example for strike tag:</h3>
+<p><s>This is striked text</s></p>
+<strike>This is a  striked text</strike> <br> <br>
+<u>This is a underlined text</u> <br> <br>
+<strong>This is a strong text</strong>
+<b>This is a bold text</b> <br> <br>
+
+<p>i want to write chemical formula for water: H<sub>2</sub>O</p>
+<p>what is the value of 5<sup>2</sup>?</p>
+===============================================
+
+Forms in HTML :
+Forms used to create login and registration pages etc...
+
+<label>Enter your name</label>
+<input type="text">
+<label>Enter your password</label>
+<input type="password">
+
+<button>Click me </button>
+<input type="button>
+
+</form>
+
+--------------------------------------------------
+--------------------------------------------------
+
+Flex and Grid in CSS:
+
+Flex is a css layout used to HTML elements in Flexible positions in web page.
+EX: place HTML element in left and right or place HTML elements on top of the web page or the bottom of the web page.
+
+Properties:
+
+display: flex;
+flex-direction:  left, right, reverse-right and reverse-left.
+Justify-content: space-around , space-between ,center.
+flex-wrap: np wrap, wrap.reverse wrap
+--------------------------------
+Ex:<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+            gap: 10px;
+            flex-direction:  row-reverse;
+        }
+
+        .container div {
+            width:100px;
+            height:100px;
+            background-color:gold;
+            display:flex;
+        }
+    </style>
+</head>
+
+
+<body>
+    <h1 style="text-align: center;background-color: cornflowerblue;">This is an example for Flex properties</h1>
+    <div class="container">
+        <div>Box1</div>
+        <div>Box2</div>
+        <div>Box3</div>
+    </div>
+
+</body>
+</html>
+
+Grid in CSS:
+Grid is a layout used to arrange HTML elements in a proper position by using the flex.
+
+Grid properties:
+1)Grid-Template-Rows
+2)Grid-Template-Columns
+3)Grid-Rows
+4)Grid-Columns
+
+=============================
+GIT: Global Information Tracker.
+GIT is a distributed Version control system ,GITHUB is a software used to store, retrieve, process, and exchange information.
+
+step-1:Download and install GIT into your system.
+step-2:Check the GIT version after successful installation.
+       To check the version : First ,open Command Prompt (Windows + R) in command prompt, use the command git --version
+step-3:Create a folder with the name Data
+       Open that folder with VS code
+       In VS code ,open the terminal
+       *Make sure your terminal must be in the cmd mode or not
+       List of commands used to transfer the data from Local system to Remote system
+       Create a Repo. Repo means a folder we have 2 kinds of repo are there 1)Local Repo
+                                                                            2)Remote Repo
+       List of the commands used in terminal:
+       1)git init(after using this command a ,md file is created in localrepo, some times this file may in Hidden mode, kindly unlock that hidden mode to visible the .Md file)
+       2) git config --global user.name"username"( what you have given at the time of GITLAB account creation)
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p {
+            color:goldenrod ;
+        }
+        h1 { 
+            color:pink;
+        }
+    </style>
+</head>
+<body>
+    <h1>Example for Type selectors</h1>
+    <p>This is another line for Type selectors</p>
+    <h2>This also for selector</h2>
+</body>
+</html>
+
+==============================
+Example for UNIVERSAL SELECTORS:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            color:burlywood;
+        }
+    </style>
+</head>
+<body>
+    <h1>Example for Universal selectors:</h1>
+    <h2>This is Harshi</h2>
+    <p>This is Venu</p>
+    <p>i am from JRG</p>
+</body>
+</html>
+
+===========================
+Example for id selector:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #harshi {
+            color:cornflowerblue;
+        }
+        #venu {
+            color:darksalmon;
+        }
+    </style>
+   
+</head>
+<body>
+    <h1 id="harshi">Example for id selector:</h1>
+    <h2 id="venu">Another example for id selector</h2>
+   
+</body>
+</html>
+
+===============================
+Example for CLASS selector:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .harshi {
+            color:cornflowerblue;
+        }
+        .venu {
+            color:darksalmon;
+        }
+    </style>
+   
+</head>
+<body>
+    <h1 class="harshi">Example for id selector:</h1>
+    <h2 class="venu">Another example for id selector</h2>
+   
+</body>
+</html>
+
+=========================
+Example for PSUEDO Selector:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button:hover {
+            background-color: lightblue;
+        }
+        h2::first-letter {
+            color:coral;
+            font-size: 2em;
+        }
+    </style>
+</head>
+<body>
+    <h2>Example for Psuedo selector:</h2>
+   <button>Click Me</button>
+</body>
+</html>
+=====================
+Example for DESENDANT selector:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div>p {
+            color:blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Example for desendant selector</h1>
+    <div>
+        <p>This is a paragraph inside a div.</p>
+        <p>This is another paragraph inside the same div.</p>
+    </div>
+    <p>This is a paragraph outside the div.</p>
+</body>
+</html>
+
+===================================
+GIT Notes:
+------------------------
+in the terminal:
+
+1)git init
+2)git config --global user.name "KotipalliHarshitha"
+3)git config --global user.email "venusai0502@gmail.com"
+4)git remote add origin HTTPLINK paste here after that create 2 html files
+5)git add .
+6)git commit -m"first commit"
+7)git push -u origin master or main
+
+================================
+What is branch in git?
+branch is a building block.
+
+How to create a branch?
+git branch nameofthebranch
+ex:git branch gopi
+
+How to switch from one branch to the another branch?
+git checkout branchname
+
+How tomerge two or more branches?
+git merge nameofthebranch
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
